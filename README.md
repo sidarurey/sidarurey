@@ -1,12 +1,14 @@
 # Hi, I'm Sidar Ürey 👋
 
 Computer Engineering student at **İstanbul Bilgi University**, based in İstanbul, Türkiye.
-I'm interested in Python, software testing and databases.
+I'm interested in Python, TypeScript, software testing and databases.
 
 ## Skills
 
-- **Languages and testing:** Python, pytest
-- **Property-based and mutation testing:** Hypothesis, mutmut
+- **Languages:** Python, TypeScript, SQL
+- **Web:** React, Vite, Tailwind CSS
+- **Testing:** pytest, Hypothesis (property-based testing), mutmut (mutation testing), Vitest, Playwright
+- **Databases:** PostgreSQL (PL/pgSQL triggers, functions, views), ER modelling, normalization
 - **Tooling:** Git, GitHub Actions (CI)
 
 ## Featured projects
@@ -22,8 +24,10 @@ A strict CSV parser in Python, tested with property-based fuzzing (Hypothesis) w
 
 ### Furniture ERP database (CMPE 351)
 A PostgreSQL database for a furniture manufacturer with three warehouses.
-- Requirements and business rules, ER diagram
-- Normalization to 3NF/BCNF, with SQL scripts that check lossless joins and dependencies
+- Requirements, business rules and ER diagram; normalization to 3NF/BCNF, with SQL scripts that check lossless joins and dependencies
+- Generated sample data covering a full year, with a script that checks its volumes and business rules
+- 20 business queries, five views (including an updatable view `WITH CHECK OPTION`)
+- Triggers for the stock ledger, order status flow, pricing and auditing, plus guard triggers and table functions
 
 ## Contact
 
