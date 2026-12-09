@@ -3,7 +3,25 @@
 Computer Engineering student at **İstanbul Bilgi University**, based in İstanbul, Türkiye.
 I'm interested in Python, TypeScript, software testing and databases.
 
+## Currently
+
+- 🚀 Building **[Clashless](https://clashless.vercel.app)**, a course schedule planner for Bilgi students
+- 🗄️ Finishing my CMPE 351 database project (PostgreSQL ERP) and its report
+- 📚 Studying Computer Engineering at İstanbul Bilgi University
+
 ## Skills
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 - **Languages:** Python, TypeScript, SQL
 - **Web:** React, Vite, Tailwind CSS, PWA
