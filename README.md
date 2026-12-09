@@ -67,5 +67,5 @@ A strict CSV parser in Python, tested with property-based fuzzing (Hypothesis) w
 
 ## Contact
 
-- LinkedIn: [Sidar Ürey](https://www.linkedin.com/in/sidar-%C3%BCrey-7663013a3/)
+- LinkedIn: [Sidar Ürey](https://www.linkedin.com/in/sidarurey/)
 - Email: [sidarurey@gmail.com](mailto:sidarurey@gmail.com)
