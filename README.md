@@ -13,6 +13,7 @@ I'm interested in Python, TypeScript, software testing and databases.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
@@ -23,7 +24,7 @@ I'm interested in Python, TypeScript, software testing and databases.
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-- **Languages:** Python, TypeScript, SQL
+- **Languages:** Python, TypeScript, Java, SQL
 - **Web:** React, Vite, Tailwind CSS, PWA
 - **Testing:** pytest, Hypothesis (property-based testing), mutmut (mutation testing), Vitest, Playwright
 - **Databases:** PostgreSQL (PL/pgSQL procedures, triggers, functions, views), ER modelling, normalization, transactions and concurrency, query tuning with EXPLAIN, roles and row-level security
@@ -39,6 +40,12 @@ A web app that helps İstanbul Bilgi University students build the best weekly s
 - Exports to the advisor as text or PNG, and to your calendar as `.ics`; works offline as a PWA
 - React 18, strict TypeScript, Vite, Tailwind CSS, zustand, zod, Web Worker
 - Tested with Vitest and Testing Library, plus Playwright end-to-end tests on desktop and phone with axe accessibility checks; CI on GitHub Actions
+
+### [Robin Hood vs linear probing](https://github.com/sidarurey/robin-hood-hashing) (open source)
+Two open-addressing hash maps in Java, built to measure what Robin Hood hashing actually buys you.
+- Robin Hood insertion with early-exit lookups and backward-shift deletion; linear probing with tombstone rebuilds
+- Differential tests against `java.util.HashMap` (60 seeded runs × 20,000 random operations) plus invariant checks; CI on Java 17 and 21
+- Benchmark: at 90 % load the worst successful probe drops from 901 to 51 slots and an average miss from 50 to 6 slots
 
 ### Furniture ERP database (CMPE 351)
 A PostgreSQL database for a furniture manufacturer with three warehouses.
@@ -56,7 +63,7 @@ A strict CSV parser in Python, tested with property-based fuzzing (Hypothesis) w
 - CI on Python 3.10 – 3.14 with GitHub Actions
 - 10-page project report
 
-> The source code of these projects is in private repositories; the two course projects stay private as the courses require.
+> Clashless and the two course projects (CMPE 351, CMPE 411) are in private repositories; the course projects stay private as the courses require.
 
 ## Contact
 
