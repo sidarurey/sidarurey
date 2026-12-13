@@ -6,7 +6,7 @@ I'm interested in Python, TypeScript, software testing and databases.
 ## Currently
 
 - 🚀 Building **[Clashless](https://clashless.vercel.app)**, a course schedule planner for Bilgi students
-- 🗄️ Finishing my CMPE 351 database project (PostgreSQL ERP) and its report
+- 🗄️ Wrapped up my CMPE 351 database project (PostgreSQL ERP, v1.0 with an 11-page report); live demo next
 - 📚 Studying Computer Engineering at İstanbul Bilgi University
 
 ## Skills
@@ -48,7 +48,7 @@ Two open-addressing hash maps in Java, built to measure what Robin Hood hashing 
 - Benchmark: at 90 % load the worst successful probe drops from 901 to 51 slots and an average miss from 50 to 6 slots
 
 ### Furniture ERP database (CMPE 351)
-A PostgreSQL database for a furniture manufacturer with three warehouses.
+A PostgreSQL database for a furniture manufacturer with three warehouses. Final version v1.0, with an 11-page report.
 - Requirements, business rules, ER diagram; normalization to 3NF/BCNF with SQL checks for lossless joins and dependencies
 - A year of generated sample data, 20 business queries, views (including an updatable view `WITH CHECK OPTION`)
 - Stored procedures, triggers and functions that enforce the business rules, with a breaking test for each rule
