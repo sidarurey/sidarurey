@@ -3,11 +3,6 @@
 Computer Engineering student at **İstanbul Bilgi University**, based in İstanbul, Türkiye.
 I'm interested in Python, TypeScript, software testing and databases.
 
-## Currently
-
-- 🚀 Building **[Clashless](https://clashless.vercel.app)**, a course schedule planner for Bilgi students
-- 🗄️ Wrapped up my [furniture ERP database](https://github.com/sidarurey/furniture-erp-database) (PostgreSQL, v1.0 with an 11-page report); live demo next
-- 📚 Studying Computer Engineering at İstanbul Bilgi University
 
 ## Skills
 
