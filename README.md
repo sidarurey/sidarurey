@@ -6,7 +6,7 @@ I'm interested in Python, TypeScript, software testing and databases.
 ## Currently
 
 - 🚀 Building **[Clashless](https://clashless.vercel.app)**, a course schedule planner for Bilgi students
-- 🗄️ Wrapped up my CMPE 351 database project (PostgreSQL ERP, v1.0 with an 11-page report); live demo next
+- 🗄️ Wrapped up my [furniture ERP database](https://github.com/sidarurey/furniture-erp-database) (PostgreSQL, v1.0 with an 11-page report); live demo next
 - 📚 Studying Computer Engineering at İstanbul Bilgi University
 
 ## Skills
@@ -34,7 +34,7 @@ I'm interested in Python, TypeScript, software testing and databases.
 
 ### [Clashless](https://clashless.vercel.app): course schedule planner for Bilgi students
 A web app that helps İstanbul Bilgi University students build the best weekly schedule before registration.
-**Try it:** [clashless.vercel.app](https://clashless.vercel.app) (unofficial, runs on sample data for now)
+**Try it:** [clashless.vercel.app](https://clashless.vercel.app) · **Code:** [sidarurey/Clashless](https://github.com/sidarurey/Clashless) (unofficial, runs on sample data for now)
 - Suggests the right courses (retakes, curriculum, elective packages), shows prerequisites and course difficulty
 - Generates conflict-free section combinations and ranks them by your preferences (free days, latest class, daily load)
 - Exports to the advisor as text or PNG, and to your calendar as `.ics`; works offline as a PWA
@@ -47,7 +47,7 @@ Two open-addressing hash maps in Java, built to measure what Robin Hood hashing 
 - Differential tests against `java.util.HashMap` (60 seeded runs × 20,000 random operations) plus invariant checks; CI on Java 17 and 21
 - Benchmark: at 90 % load the worst successful probe drops from 901 to 51 slots and an average miss from 50 to 6 slots
 
-### Furniture ERP database (CMPE 351)
+### [Furniture ERP database](https://github.com/sidarurey/furniture-erp-database)
 A PostgreSQL database for a furniture manufacturer with three warehouses. Final version v1.0, with an 11-page report.
 - Requirements, business rules, ER diagram; normalization to 3NF/BCNF with SQL checks for lossless joins and dependencies
 - A year of generated sample data, 20 business queries, views (including an updatable view `WITH CHECK OPTION`)
@@ -56,14 +56,12 @@ A PostgreSQL database for a furniture manufacturer with three warehouses. Final 
 - Concurrency experiments (lost update, deadlock, write skew) across isolation levels, and index tuning with `EXPLAIN ANALYZE` on 300,000 rows
 - Extras: monthly partitioning, a materialized view with window-function analytics, a `pg_dump`/`pg_restore` round trip, and a small C client using parameterized queries
 
-### Strict CSV parser with LLM-seeded fuzzing (CMPE 411)
+### [Strict CSV parser with LLM-seeded fuzzing](https://github.com/sidarurey/csv-parser-fuzzing)
 A strict CSV parser in Python, tested with property-based fuzzing (Hypothesis) where an LLM supplies the seed inputs.
 - 148 tests
 - Mutation analysis with mutmut: 94.3 % mutation score, every non-equivalent mutant killed
 - CI on Python 3.10 – 3.14 with GitHub Actions
 - 10-page project report
-
-> Clashless and the two course projects (CMPE 351, CMPE 411) are in private repositories; the course projects stay private as the courses require.
 
 ## Contact
 
