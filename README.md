@@ -44,7 +44,7 @@ Reads e-Fatura / e-Arşiv XML files (UBL-TR) and turns them into monthly income,
 - Outputs a single-file HTML report with charts, an Excel workbook for your accountant, and CSV; drag-and-drop UI for non-technical users
 - Python 3.10+, no dependencies
 
-### [Robin Hood vs linear probing](https://github.com/sidarurey/robin-hood-hashing) (open source)
+### [Robin Hood vs linear probing](https://github.com/sidarurey/robin-hood-hashing)
 Two open-addressing hash maps in Java, built to measure what Robin Hood hashing actually buys you.
 - Robin Hood insertion with early-exit lookups and backward-shift deletion; linear probing with tombstone rebuilds
 - Differential tests against `java.util.HashMap` (60 seeded runs × 20,000 random operations) plus invariant checks; CI on Java 17 and 21
