@@ -36,6 +36,14 @@ A web app that helps İstanbul Bilgi University students build the best weekly s
 - React 18, strict TypeScript, Vite, Tailwind CSS, zustand, zod, Web Worker
 - Tested with Vitest and Testing Library, plus Playwright end-to-end tests on desktop and phone with axe accessibility checks; CI on GitHub Actions
 
+### [Faturacı](https://github.com/sidarurey/faturaci): offline income, expense and VAT reports from Turkish e-invoices
+Reads e-Fatura / e-Arşiv XML files (UBL-TR) and turns them into monthly income, expense, profit and VAT reports, fully offline.
+- VAT breakdown by rate (withholding included), quarterly summaries for provisional tax periods, rule-based expense categories
+- Checks for duplicate invoices (same ETTN), invoices whose totals don't add up, invalid tax IDs, and foreign-currency invoices without a rate
+- Handles real-world files: GİB envelopes with several invoices, nested zip archives, BOM-prefixed XML
+- Outputs a single-file HTML report with charts, an Excel workbook for your accountant, and CSV; drag-and-drop UI for non-technical users
+- Python 3.10+, no dependencies
+
 ### [Robin Hood vs linear probing](https://github.com/sidarurey/robin-hood-hashing) (open source)
 Two open-addressing hash maps in Java, built to measure what Robin Hood hashing actually buys you.
 - Robin Hood insertion with early-exit lookups and backward-shift deletion; linear probing with tombstone rebuilds
@@ -51,7 +59,7 @@ A PostgreSQL database for a furniture manufacturer with three warehouses. Final 
 - Concurrency experiments (lost update, deadlock, write skew) across isolation levels, and index tuning with `EXPLAIN ANALYZE` on 300,000 rows
 - Extras: monthly partitioning, a materialized view with window-function analytics, a `pg_dump`/`pg_restore` round trip, and a small C client using parameterized queries
 
-### [Strict CSV parser with LLM-seeded fuzzing](https://github.com/sidarurey/csv-parser-fuzzing)
+### [CSV Guard: strict CSV parser with LLM-seeded fuzzing](https://github.com/sidarurey/csv-parser-fuzzing)
 A strict CSV parser in Python, tested with property-based fuzzing (Hypothesis) where an LLM supplies the seed inputs.
 - 148 tests
 - Mutation analysis with mutmut: 94.3 % mutation score, every non-equivalent mutant killed
