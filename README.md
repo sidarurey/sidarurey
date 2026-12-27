@@ -3,7 +3,6 @@
 Computer Engineering student at **İstanbul Bilgi University**, based in İstanbul, Türkiye.
 I'm interested in Python, TypeScript, software testing and databases.
 
-
 ## Skills
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -19,52 +18,35 @@ I'm interested in Python, TypeScript, software testing and databases.
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-- **Languages:** Python, TypeScript, Java, SQL
-- **Web:** React, Vite, Tailwind CSS, PWA
-- **Testing:** pytest, Hypothesis (property-based testing), mutmut (mutation testing), Vitest, Playwright
-- **Databases:** PostgreSQL (PL/pgSQL procedures, triggers, functions, views), ER modelling, normalization, transactions and concurrency, query tuning with EXPLAIN, roles and row-level security
-- **Tooling:** Git, GitHub Actions (CI)
+**Also:** SQL and PL/pgSQL, property-based testing (Hypothesis), mutation testing (mutmut), query tuning with `EXPLAIN`, transactions and concurrency, row-level security
 
 ## Featured projects
 
-### [Clashless](https://clashless.vercel.app): course schedule planner for Bilgi students
-A web app that helps İstanbul Bilgi University students build the best weekly schedule before registration.
-**Try it:** [clashless.vercel.app](https://clashless.vercel.app) · **Code:** [sidarurey/Clashless](https://github.com/sidarurey/Clashless) (unofficial, runs on sample data for now)
-- Suggests the right courses (retakes, curriculum, elective packages), shows prerequisites and course difficulty
-- Generates conflict-free section combinations and ranks them by your preferences (free days, latest class, daily load)
-- Exports to the advisor as text or PNG, and to your calendar as `.ics`; works offline as a PWA
-- React 18, strict TypeScript, Vite, Tailwind CSS, zustand, zod, Web Worker
-- Tested with Vitest and Testing Library, plus Playwright end-to-end tests on desktop and phone with axe accessibility checks; CI on GitHub Actions
+### [Clashless](https://github.com/sidarurey/Clashless): course schedule planner
+Helps İstanbul Bilgi University students build a conflict-free week before registration. **[Try it live](https://clashless.vercel.app)** (unofficial, runs on sample data for now)
+- Suggests courses from the curriculum and prerequisites, then ranks section combinations by the student's preferences
+- Works offline as a PWA; exports to text, PNG and `.ics`
+- React, strict TypeScript and a Web Worker; unit, end-to-end and accessibility tests in CI
 
-### [Faturacı](https://github.com/sidarurey/faturaci): offline income, expense and VAT reports from Turkish e-invoices
-Reads e-Fatura / e-Arşiv XML files (UBL-TR) and turns them into monthly income, expense, profit and VAT reports, fully offline.
-- VAT breakdown by rate (withholding included), quarterly summaries for provisional tax periods, rule-based expense categories
-- Checks for duplicate invoices (same ETTN), invoices whose totals don't add up, invalid tax IDs, and foreign-currency invoices without a rate
-- Handles real-world files: GİB envelopes with several invoices, nested zip archives, BOM-prefixed XML
-- Outputs a single-file HTML report with charts, an Excel workbook for your accountant, and CSV; drag-and-drop UI for non-technical users
-- Python 3.10+, no dependencies
+### [Faturacı](https://github.com/sidarurey/faturaci): VAT reports from Turkish e-invoices
+Turns e-Fatura / e-Arşiv XML files into income, expense and VAT reports. Runs fully offline, in Python with no dependencies.
+- Handles refunds, withholding, carried-forward VAT and rejected invoices; flags duplicates and totals that don't add up
+- Reads all 41 sample invoices in the official UBL-TR packages
+- HTML, Excel and CSV output, with a drag-and-drop interface for non-technical users
 
-### [Robin Hood vs linear probing](https://github.com/sidarurey/robin-hood-hashing)
+### [Robin Hood vs linear probing](https://github.com/sidarurey/robin-hood-hashing): hash maps, measured
 Two open-addressing hash maps in Java, built to measure what Robin Hood hashing actually buys you.
-- Robin Hood insertion with early-exit lookups and backward-shift deletion; linear probing with tombstone rebuilds
-- Differential tests against `java.util.HashMap` (60 seeded runs × 20,000 random operations) plus invariant checks; CI on Java 17 and 21
-- Benchmark: at 90 % load the worst successful probe drops from 901 to 51 slots and an average miss from 50 to 6 slots
+- At 90 % load the worst successful probe drops from 901 to 51 slots, and an average miss from 50 to 6
+- Differential tests against `java.util.HashMap`: 60 seeded runs of 20,000 random operations
 
-### [Furniture ERP database](https://github.com/sidarurey/furniture-erp-database)
-A PostgreSQL database for a furniture manufacturer with three warehouses. Final version v1.0, with an 11-page report.
-- Requirements, business rules, ER diagram; normalization to 3NF/BCNF with SQL checks for lossless joins and dependencies
-- A year of generated sample data, 20 business queries, views (including an updatable view `WITH CHECK OPTION`)
-- Stored procedures, triggers and functions that enforce the business rules, with a breaking test for each rule
-- Roles with least-privilege grants and row-level security
-- Concurrency experiments (lost update, deadlock, write skew) across isolation levels, and index tuning with `EXPLAIN ANALYZE` on 300,000 rows
-- Extras: monthly partitioning, a materialized view with window-function analytics, a `pg_dump`/`pg_restore` round trip, and a small C client using parameterized queries
+### [Furniture ERP database](https://github.com/sidarurey/furniture-erp-database): PostgreSQL
+A 23-table database for a manufacturer with three warehouses. Triggers and procedures enforce the business rules.
+- A breaking test for every business rule, least-privilege roles and row-level security; built and tested in CI on PostgreSQL 16 and 17
+- Reproduced lost updates, deadlocks and write skew; tuned indexes on 300,000 rows with `EXPLAIN ANALYZE`
 
-### [CSV Guard: strict CSV parser with LLM-seeded fuzzing](https://github.com/sidarurey/csv-parser-fuzzing)
-A strict CSV parser in Python, tested with property-based fuzzing (Hypothesis) where an LLM supplies the seed inputs.
-- 148 tests
-- Mutation analysis with mutmut: 94.3 % mutation score, every non-equivalent mutant killed
-- CI on Python 3.10 – 3.14 with GitHub Actions
-- 10-page project report
+### [CSV Guard](https://github.com/sidarurey/csv-parser-fuzzing): fuzz-tested CSV parser
+A strict CSV parser in Python, tested with property-based fuzzing seeded by LLM-generated inputs.
+- 148 tests and a 94.3 % mutation score, with every non-equivalent mutant killed
 
 ## Contact
 
