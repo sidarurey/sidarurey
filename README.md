@@ -28,6 +28,12 @@ Helps İstanbul Bilgi University students build a conflict-free week before regi
 - Works offline as a PWA; exports to text, PNG and `.ics`
 - React, strict TypeScript and a Web Worker; unit, end-to-end and accessibility tests in CI
 
+### [OmniLog](https://github.com/metezd/OmniLog): team project, game and TV tracker
+A six-person FastAPI, Next.js and PostgreSQL app. I am its most active contributor, with 69 merged pull requests.
+- Built the embedding-based recommendations and the automatic spoiler detection for reviews
+- Hardened it for production: login limits, session revocation, security headers, rate limiting, and a retest with OWASP ZAP
+- Raised the CI coverage gate to 90 % and added load tests on the production stack
+
 ### [Faturacı](https://github.com/sidarurey/faturaci): VAT reports from Turkish e-invoices
 Turns e-Fatura / e-Arşiv XML files into income, expense and VAT reports. Runs fully offline, in Python with no dependencies.
 - Handles refunds, withholding, carried-forward VAT and rejected invoices; flags duplicates and totals that don't add up
@@ -47,6 +53,9 @@ A 23-table database for a manufacturer with three warehouses. Triggers and proce
 ### [CSV Guard](https://github.com/sidarurey/csv-parser-fuzzing): fuzz-tested CSV parser
 A strict CSV parser in Python, tested with property-based fuzzing seeded by LLM-generated inputs.
 - 148 tests and a 94.3 % mutation score, with every non-equivalent mutant killed
+
+### POWER: iOS political career simulation (in development)
+A solo game project in Swift and SwiftUI. The simulation engine is a separate Swift package with more than 200 automated tests. The code is private until release.
 
 ## Contact
 
